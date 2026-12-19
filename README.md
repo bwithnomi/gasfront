@@ -2,6 +2,8 @@
 
 A live weather report for Ethereum mainnet: **https://gasfront.vercel.app**
 
+[![Gasfront at 41°F: thin, squeezed digits for cheap gas, a real 50 ETH whale transfer striking as lightning over a skyline of recent blocks](docs/screenshot.jpg)](https://gasfront.vercel.app)
+
 | Onchain | Weather |
 |---|---|
 | Base fee (gwei) | Temperature. The digits get wider and heavier as gas rises |
