@@ -27,7 +27,7 @@ export default async function Image() {
         }}
       >
         <div style={{ display: "flex", fontSize: 36, fontWeight: 700, color: "#ffb547" }}>
-          Chain Weather
+          Gasfront
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: 40 }}>
           <div style={{ display: "flex", flexDirection: "column" }}>

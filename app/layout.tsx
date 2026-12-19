@@ -6,7 +6,7 @@ import "./globals.css";
 const anybody = Anybody({ subsets: ["latin"], axes: ["wdth"], variable: "--font-anybody" });
 
 export const metadata: Metadata = {
-  title: "Chain Weather: live weather for Ethereum",
+  title: "Gasfront: live weather for Ethereum",
   description: "Gas is the temperature, whales are lightning, stablecoins are rain. A live weather report for Ethereum mainnet.",
 };
 

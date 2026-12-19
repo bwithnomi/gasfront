@@ -139,7 +139,7 @@ export default function ChainWeather() {
         />
 
         <header className="masthead">
-          <span className="wordmark">Chain Weather</span>
+          <span className="wordmark">Gasfront</span>
           <span className="station">
             <span key={pulse} className={`dot${pulse ? " beat" : ""}`} aria-hidden />
             {weather ? (

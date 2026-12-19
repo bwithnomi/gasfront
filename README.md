@@ -1,12 +1,12 @@
-# Chain Weather ⛈️
+# Gasfront ⛈️
 
-A live weather report for Ethereum mainnet.
+A live weather report for Ethereum mainnet: **https://gasfront.vercel.app**
 
 | Onchain | Weather |
 |---|---|
-| Base fee (gwei) | Temperature (click to switch °F / °C) |
+| Base fee (gwei) | Temperature. The digits get wider and heavier as gas rises |
 | Block fullness | Cloud cover |
-| ETH transfers ≥ 25 ETH | Lightning strikes, plus the Whale Watch ticker |
+| ETH transfers ≥ 25 ETH | Lightning strikes, plus the whale transfers ticker |
 | USDC + USDT volume in the block | Rain (some drops are `$`) |
 | Each new block | A gust of wind, and a new building in the skyline (height = tx count) |
 
