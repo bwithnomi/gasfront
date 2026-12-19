@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Gasfront: the site's scene in miniature. Sky, a degree ring, a skyline of blocks with one lit window. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#225ca8"/>
+      <stop offset="1" stop-color="#96c6e8"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="32" height="32" rx="7"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="32" height="32" fill="url(#sky)"/>
+    <circle cx="11" cy="10.5" r="4.6" fill="none" stroke="#f3f5f8" stroke-width="2.8"/>
+    <path fill="#34405a" d="M0 32V22h7v-3h7v13zM15 32V15h8v17zM24 32V20h8v12z"/>
+    <rect x="17" y="18" width="4" height="4.5" fill="#ffb547"/>
+  </g>
+</svg>
